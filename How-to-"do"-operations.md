@@ -49,4 +49,4 @@ It is the Translator component's responsibility to parse this workflow instructi
 A couple situations may arise that will require more careful handling.
 
 1. Your Translator component implements operations in addition to lookup. If appropriate operation definitions already exist, please advertise each of them and apply them upon request. Otherwise create an issue or pull request on the [operations-and-workflow repository](https://github.com/NCATSTranslator/OperationsAndWorkflows)
-1. You receive a workflow instruction with more than one element. The expected behavior in this case has not been fully fleshed out by OWWG. KPs and ARAs are not expected to handle this right now. If you receive such a request, please report it to the client and/or to OWWG. Further guidance will be coming.
+1. You receive a workflow instruction with more than one element. If your component is not able to execute _each instruction/operation_, return an HTTP error 501 (not implemented) and do not attempt to process the query.
