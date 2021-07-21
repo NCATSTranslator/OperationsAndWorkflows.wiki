@@ -42,7 +42,7 @@ TRAPI 1.2.x will include a new `workflow` field in each request:
 }
 ```
 
-It is the Translator component's responsibility to parse this workflow instruction and behave accordingly. If you're implementing lookup and the request looks like the above, you're good to go. If the requested workflow includes operations that are not included in your `x-trapi` advertisement, the client has made an improper request. Return a HTTP status code 400 with a helpful message.
+It is the Translator component's responsibility to parse this workflow instruction and behave accordingly. If you're implementing lookup and the request looks like the above, you're good to go. If the requested workflow includes operations that are not included in your `x-trapi` advertisement, the client has made an improper request. Return an HTTP status code 400 with a helpful message.
 
 ## More complicated situations
 
