@@ -35,7 +35,7 @@ TRAPI 1.2.x will include a new `workflow` field in each request:
 
 ```json
 {
-    "message": ...
+    "message": ...,
     "workflow": [
         "lookup"
     ]
